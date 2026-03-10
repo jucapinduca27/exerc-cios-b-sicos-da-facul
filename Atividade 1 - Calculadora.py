@@ -1,0 +1,11 @@
+print('\nSeja bem-vindo à Calculadora!\n ')
+n1 = float(input("Digite o primeiro número:")) 
+n2 = float(input("\nDigite o segundo número:"))
+print(f"\nA adição é: {n1 + n2}\n")
+print(f"A multiplicação é: {n1 * n2}\n")
+print(f"A subtração é: {n1 - n2}\n")
+print(f"A divisão é: {n1 / n2}\n")
+print(f"A divisão sem resto é: {n1 // n2}\n")
+print(f"O resto da divisão é: {n1 % n2}\n")
+print(f"A potência {n1}^{n2}: {n1 ** n2}\n")
+
